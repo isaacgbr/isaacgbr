@@ -1,59 +1,81 @@
-<div align="center">
+## Sobre mim
 
-<img src="./assets/github-cover.png" width="100%" alt="Capa do perfil de Isaac Gabriel" />
+Sou estudante de Análise e Desenvolvimento de Sistemas, em fase de conclusão da graduação, e atuo como desenvolvedor web freelancer.
 
-</div>
+Desenvolvo sites e aplicações web, participando desde o planejamento até a publicação.
 
-## 👨🏻‍💻 Sobre mim
+Minha trajetória inclui três anos no Exército Brasileiro e experiência nas áreas administrativa e financeira. Busco minha primeira oportunidade em uma equipe de tecnologia, com interesse em engenharia de software e gestão de projetos.
 
-Tenho interesse em desenvolvimento de software e busco minha primeira oportunidade profissional na área de tecnologia.
+## Tecnologias e competências
 
-Durante a graduação, tive contato com fundamentos de programação, desenvolvimento web, APIs, bancos de dados e versionamento de código, além de atividades acadêmicas envolvendo o desenvolvimento de aplicações.
-
-Minha experiência profissional anterior nas áreas administrativa e financeira também contribuiu para desenvolver organização, responsabilidade e capacidade analítica.
-
----
-
-## 🛠️ Conhecimentos
-
-- **Fundamentos de Programação:** lógica, variáveis, condicionais e estruturas de repetição;
-- **Desenvolvimento Web:** fundamentos de HTML, CSS e JavaScript aplicados à construção de interfaces e funcionalidades web;
-- **APIs e HTTP:** requisições, endpoints, métodos HTTP, operações CRUD e comunicação entre aplicações;
-- **Banco de Dados:** fundamentos de armazenamento, consulta e manipulação de dados;
-- **Git e GitHub:** fundamentos de versionamento de código e organização de alterações;
-- **Arquitetura de Aplicações:** noções de separação de responsabilidades e organização em camadas;
-- **Inteligência Artificial:** utilização de IA como apoio à pesquisa, aprendizado, compreensão de código, documentação e resolução de problemas.
-
-### 💻 Tecnologias utilizadas em estudos e projetos
+### Frontend
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,java,postgres,sqlite,prisma,git,github,docker,openai" alt="Tecnologias utilizadas em estudos e projetos" />
+  <img src="https://skillicons.dev/icons?i=html" width="28" align="absmiddle" /> &nbsp; HTML5 &emsp;
+  <img src="https://skillicons.dev/icons?i=css" width="28" align="absmiddle" /> &nbsp; CSS3 &emsp;
+  <img src="https://skillicons.dev/icons?i=js" width="28" align="absmiddle" /> &nbsp; JavaScript &emsp;
+  <img src="https://skillicons.dev/icons?i=react" width="28" align="absmiddle" /> &nbsp; React
 </p>
 
----
+Desenvolvimento de interfaces responsivas, componentização e integração com APIs.
 
-## 💼 Experiência profissional
+### Backend
 
-Experiência nas áreas administrativa e financeira, com atuação em rotinas de controle, organização de processos e documentos, elaboração de planilhas e utilização de sistemas corporativos.
-
----
-
-## 🎓 Formação
-
-**Tecnólogo em Análise e Desenvolvimento de Sistemas**  
-UNINASSAU — Conclusão prevista: dez/2026
-
----
-
-## 📫 Contato
-
-<p align="left">
-  <a href="mailto:isaacgbr7@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-isaacgbr7%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/>
-  </a>
-  <a href="https://www.linkedin.com/in/isaacgbr/">
-    <img src="https://img.shields.io/badge/LinkedIn-Isaac_Gabriel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts" width="28" align="absmiddle" /> &nbsp; TypeScript &emsp;
+  <img src="https://skillicons.dev/icons?i=nodejs" width="28" align="absmiddle" /> &nbsp; Node.js &emsp;
+  <img src="https://skillicons.dev/icons?i=express" width="28" align="absmiddle" /> &nbsp; Express
 </p>
 
-</div>
+Desenvolvimento de APIs REST, arquitetura em camadas, regras de negócio, validação de dados e autenticação JWT.
+
+### Banco de dados
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres" width="28" align="absmiddle" /> &nbsp; PostgreSQL &emsp;
+  <img src="https://skillicons.dev/icons?i=prisma" width="28" align="absmiddle" /> &nbsp; Prisma &emsp;
+  <img src="https://skillicons.dev/icons?i=supabase" width="28" align="absmiddle" /> &nbsp; Supabase
+</p>
+
+Modelagem de dados relacionais, consultas SQL e persistência de dados.
+
+### Ferramentas e IA
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git" width="28" align="absmiddle" /> &nbsp; Git &emsp;
+  <img src="https://skillicons.dev/icons?i=github" width="28" align="absmiddle" /> &nbsp; GitHub &emsp;
+  <img src="https://skillicons.dev/icons?i=postman" width="28" align="absmiddle" /> &nbsp; Postman &emsp;
+  <img src="https://skillicons.dev/icons?i=cloudflare" width="28" align="absmiddle" /> &nbsp; Cloudflare
+</p>
+
+Versionamento, documentação técnica, testes de APIs e publicação de aplicações.
+
+Utilização de ChatGPT e Codex como ferramentas de apoio ao desenvolvimento.
+
+## Atuação profissional
+
+**Desenvolvedor Web Full Stack — Freelancer**  
+Novembro de 2026 — Atualmente
+
+- Levantamento de requisitos e definição de escopo.
+- Desenvolvimento de landing pages, sites e aplicações web.
+- Validação, publicação e acompanhamento de projetos.
+
+## Formação acadêmica
+
+**Análise e Desenvolvimento de Sistemas**  
+UNINASSAU — Conclusão prevista: 2027.
+
+## Contato
+
+<p>
+  <img src="https://skillicons.dev/icons?i=linkedin" width="28" align="absmiddle" />
+  &nbsp; <strong>LinkedIn:</strong>
+  <a href="https://www.linkedin.com/in/isaacgbr">Isaac Gabriel</a>
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=gmail" width="28" align="absmiddle" />
+  &nbsp; <strong>E-mail:</strong>
+  <a href="mailto:isaacgbr.dev@gmail.com">isaacgbr.dev@gmail.com</a>
+</p>
