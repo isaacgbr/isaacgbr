@@ -1,10 +1,17 @@
+
+<p align="center">
+  <a href="https://isaacgbr.github.io/">
+    <img src="./assets/portfolio-button.svg" width="320" alt="Acessar portfólio profissional de Isaac Gabriel" />
+  </a>
+</p>
+
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, em fase de conclusão da graduação, e atuo como desenvolvedor web freelancer.
+Sou desenvolvedor web freelancer e estudante de Análise e Desenvolvimento de Sistemas, em fase de conclusão da graduação.
 
-Desenvolvo sites e aplicações web, participando desde o planejamento até a publicação.
+Desenvolvo sites e aplicações web, desde o levantamento de requisitos até a publicação.
 
-Minha trajetória inclui três anos no Exército Brasileiro e experiência nas áreas administrativa e financeira. Busco minha primeira oportunidade em uma equipe de tecnologia, com interesse em engenharia de software e gestão de projetos.
+Minha trajetória inclui três anos no Exército Brasileiro e experiência nas áreas administrativa e financeira. Busco integrar uma equipe de tecnologia, evoluir no desenvolvimento Full Stack e aprofundar meus conhecimentos em engenharia de software e gestão de projetos.
 
 ## Tecnologias e competências
 
@@ -14,10 +21,12 @@ Minha trajetória inclui três anos no Exército Brasileiro e experiência nas �
   <img src="https://skillicons.dev/icons?i=html" width="28" align="absmiddle" /> &nbsp; HTML5 &emsp;
   <img src="https://skillicons.dev/icons?i=css" width="28" align="absmiddle" /> &nbsp; CSS3 &emsp;
   <img src="https://skillicons.dev/icons?i=js" width="28" align="absmiddle" /> &nbsp; JavaScript &emsp;
-  <img src="https://skillicons.dev/icons?i=react" width="28" align="absmiddle" /> &nbsp; React
+  <img src="https://skillicons.dev/icons?i=react" width="28" align="absmiddle" /> &nbsp; React &emsp;
+  <img src="https://skillicons.dev/icons?i=tailwind" width="28" align="absmiddle" /> &nbsp; Tailwind CSS &emsp;
+  <img src="https://skillicons.dev/icons?i=vite" width="28" align="absmiddle" /> &nbsp; Vite
 </p>
 
-Desenvolvimento de interfaces responsivas, componentização e integração com APIs.
+Desenvolvimento de interfaces responsivas, componentização, gerenciamento de estado e integração com APIs.
 
 ### Backend
 
@@ -51,31 +60,3 @@ Modelagem de dados relacionais, consultas SQL e persistência de dados.
 Versionamento, documentação técnica, testes de APIs e publicação de aplicações.
 
 Utilização de ChatGPT e Codex como ferramentas de apoio ao desenvolvimento.
-
-## Atuação profissional
-
-**Desenvolvedor Web Full Stack — Freelancer**  
-Novembro de 2026 — Atualmente
-
-- Levantamento de requisitos e definição de escopo.
-- Desenvolvimento de landing pages, sites e aplicações web.
-- Validação, publicação e acompanhamento de projetos.
-
-## Formação acadêmica
-
-**Análise e Desenvolvimento de Sistemas**  
-UNINASSAU — Conclusão prevista: 2027.
-
-## Contato
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linkedin" width="28" align="absmiddle" />
-  &nbsp; <strong>LinkedIn:</strong>
-  <a href="https://www.linkedin.com/in/isaacgbr">Isaac Gabriel</a>
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=gmail" width="28" align="absmiddle" />
-  &nbsp; <strong>E-mail:</strong>
-  <a href="mailto:isaacgbr.dev@gmail.com">isaacgbr.dev@gmail.com</a>
-</p>
