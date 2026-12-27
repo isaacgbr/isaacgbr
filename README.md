@@ -1,7 +1,10 @@
+<p align="center">
+  <img src="./assets/galaxy-signature.gif" width="100%" alt="Isaac Gabriel — Desenvolvedor Web" />
+</p>
 
 <p align="center">
   <a href="https://isaacgbr.github.io/">
-    <img src="./assets/portfolio-button.svg" width="320" alt="Acessar portfólio profissional de Isaac Gabriel" />
+    <img src="./assets/portfolio-button.svg" width="240" alt="Acessar portfólio" />
   </a>
 </p>
 
